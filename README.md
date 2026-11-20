@@ -11,6 +11,8 @@ repository they concern.
 | Repository | What it is |
 |---|---|
 | [pc-tuneup](https://github.com/printedwicked/pc-tuneup) | One Windows exe that checks why a PC is slow or unsafe, writes a report, and fixes only what you say yes to (Go, x64 + ARM64). |
+| [cipher-forge](https://github.com/printedwicked/cipher-forge) | A single-file, browser-only crypto bench: forge a payload, encrypt it with anything from a Caesar shift to AES-GCM, then run the classical attack toolbox against your own ciphertext and watch which schemes fold. |
+| [loopsmith](https://github.com/printedwicked/loopsmith) | Turns a video clip that doesn't loop into one that does: finds the closest-matching frame pair and closes the gap with a cross-dissolve, audio too (browser tool + ffmpeg helper). |
 | [pegsmith](https://github.com/printedwicked/pegsmith) | Design peg-light art on a grid or convert a photo to peg colours, then print a template at true physical scale (browser, no build step). |
 
 More are being prepared and will appear here once they pass review.
